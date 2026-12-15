@@ -2,7 +2,7 @@
 
 # vx
 
-**Software engineer in Uruguay · co-founder of [Poopware Laboratories](https://github.com/poopware-laboratories) · communist**
+**Software engineer in Uruguay · co-founder of [Poopware Laboratories](https://github.com/poopware-laboratories)**
 
 I write systems software from the bottom up: C on Linux down to PID 1, Rust and Zig for the tools I live in,<br>
 Vulkan when it has to draw, and TypeScript when it has to be on the web.
@@ -110,28 +110,6 @@ Vim Script   ░░░░░░░░░░░░░░░░░░░░░░�
 
 **AI**: how LLMs work, and working with them
 
-## Politics
-
-I'm a communist. I've been reading **Karl Marx**: *The Communist Manifesto* first, and working my way into the rest.
-I used to call myself an accelerationist. I don't anymore.
-
-What I believe shows up in how I work: free software, licenses that keep it free, and making the tools ourselves instead of renting them.
-
-> *The philosophers have only interpreted the world, in various ways; the point is to change it.*
-> <br>Karl Marx, *Theses on Feuerbach*
-
-## Interests
-
-Cybernetics, and cyberpunk: the games, the look, the whole idea of high tech on the street.
-
 ## Languages
 
 Spanish (Uruguay), English.
-
-<div align="center">
-
----
-
-<sub>**Workers of the world, unite!**</sub>
-
-</div>
