@@ -38,7 +38,7 @@ Where I'm a co-founder. Only the repos I've actually committed to.
 | Project | What it is | Language | Stars | My commits |
 | :-- | :-- | :-: | :-: | --: |
 | **[poopterm](https://github.com/poopware-laboratories/poopterm)** | A poop-themed terminal that is anything but crap: a fast, lightweight, hardware-accelerated terminal emulator in Rust for Linux, macOS and FreeBSD, with its own Vulkan renderer, tabs, themes, Sixel and kitty graphics, the kitty keyboard protocol, shell integration, SIMD parsing and its own font engine. | `Rust` | 7 | 446 |
-| **[caca](https://github.com/poopware-laboratories/caca)** | A modern modal code editor for the terminal, written in Zig. Kakoune-style selections, multiple cursors, no dependencies beyond mimalloc. | `Zig` | 2 | 62 |
+| **[caca](https://github.com/poopware-laboratories/caca)** | A modern modal code editor for the terminal, written in Zig. Kakoune-style selections, multiple cursors, no dependencies beyond mimalloc. | `Zig` | 2 | 69 |
 | **[pooplinux](https://github.com/poopware-laboratories/pooplinux)** | A Linux distribution built from source, on our own kernel fork, init and package manager. | `Shell` | 0 | 8 |
 | **[pooplabs-apt-repo](https://github.com/poopware-laboratories/pooplabs-apt-repo)** | Repo for poopware debian packages and cydia packages | `Shell` | 1 | 6 |
 | **[poopsuite](https://github.com/poopware-laboratories/poopsuite)** | A self-contained C boot stack (init, rc, logger, user). | `C` | 0 | 6 |
@@ -50,26 +50,26 @@ Where I'm a co-founder. Only the repos I've actually committed to.
 | Project | What it is | Language | Stars | My commits |
 | :-- | :-- | :-: | :-: | --: |
 | **[hemalith](https://github.com/vx9k/hemalith)** | A voxel sandbox written from scratch in C11 and Vulkan, with physics that tries to behave like the real world, a simulated human body instead of a health bar, and a renderer tuned for low-end hardware. | `C` | 1 | 418 |
-| **[nix](https://github.com/vx9k/nix)** |  | `Nix` | 0 | 44 |
+| **[nix](https://github.com/vx9k/nix)** |  | `Nix` | 0 | 58 |
+| **[pi-config](https://github.com/vx9k/pi-config)** |  | `TypeScript` | 0 | 29 |
 | **[website](https://github.com/vx9k/website)** |  | `TypeScript` | 0 | 29 |
-| **[pi-web](https://github.com/vx9k/pi-web)** | A hardened local web search/fetch gateway for pi. A systemd service (pi-web) performs all network work — search providers, plain HTTP fetch, and headless Chromium — behind a Unix socket. The pi extension is a thin client with zero runtime dependencies and no network access of its own. | `TypeScript` | 0 | 16 |
-| **[pi-config](https://github.com/vx9k/pi-config)** |  | `TypeScript` | 0 | 10 |
-| **[wt-nix](https://github.com/vx9k/wt-nix)** | War Thunder for NixOS: flake wrapping Gaijin's official Linux launcher (no redistribution) | `Shell` | 0 | 9 |
+| **[pi-web](https://github.com/vx9k/pi-web)** | A hardened local web search/fetch gateway for pi. A systemd service (pi-web) performs all network work — search providers, plain HTTP fetch, and headless Chromium — behind a Unix socket. The pi extension is a thin client with zero runtime dependencies and no network access of its own. | `TypeScript` | 0 | 18 |
+| **[wt-nix](https://github.com/vx9k/wt-nix)** | War Thunder for NixOS: flake wrapping Gaijin's official Linux launcher (no redistribution) | `Shell` | 0 | 10 |
 | **[dots](https://github.com/vx9k/dots)** | Dotfiles. | – | 0 | 5 |
 | **[nvim](https://github.com/vx9k/nvim)** | My Neovim config. | `Vim Script` | 0 | 2 |
 | **[vxAI](https://github.com/vx9k/vxAI)** |  | `TypeScript` | 0 | 1 |
 
 ### What it's written in
 
-<sub>Bytes of code across the 16 repos above (1069 commits of mine on their default branches).</sub>
+<sub>Bytes of code across the 16 repos above (1112 commits of mine on their default branches).</sub>
 
 ```text
-Rust         ███████████░░░░░░░░░░░░░   43.9%
-C            ███████░░░░░░░░░░░░░░░░░   28.5%
+Rust         ██████████░░░░░░░░░░░░░░   43.7%
+C            ███████░░░░░░░░░░░░░░░░░   28.4%
 Zig          ███░░░░░░░░░░░░░░░░░░░░░   11.3%
-TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░    9.0%
+TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░    9.3%
 Python       █░░░░░░░░░░░░░░░░░░░░░░░    3.2%
-Shell        ░░░░░░░░░░░░░░░░░░░░░░░░    1.4%
+Shell        ░░░░░░░░░░░░░░░░░░░░░░░░    1.5%
 Nix          ░░░░░░░░░░░░░░░░░░░░░░░░    0.6%
 Objective-C  ░░░░░░░░░░░░░░░░░░░░░░░░    0.5%
 ```
